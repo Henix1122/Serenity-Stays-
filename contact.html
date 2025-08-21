@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Serenity Stays</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    .animate-fade-in {
+      animation: fadeIn 1s ease forwards;
+    }
+    
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .contact-bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    
+    .contact-card {
+      backdrop-filter: blur(10px);
+      background-color: rgba(255, 255, 255, 0.85);
+    }
+    
+    .form-input {
+      transition: all 0.3s ease;
+    }
+    
+    .form-input:focus {
+      box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.5);
+    }
+    
+    .btn-hover-effect {
+      transition: all 0.3s ease;
+      transform: translateY(0);
+    }
+    
+    .btn-hover-effect:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px -10px rgba(74, 222, 128, 0.5);
+    }
+    
+    .social-icon {
+      transition: all 0.3s ease;
+    }
+    
+    .social-icon:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold text-green-500 flex items-center">
+          <i class="fas fa-spa mr-2"></i> Serenity Stays
+        </a>
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-600 hover:text-green-500 transition">Home</a>
+          <a href="about.html" class="text-gray-600 hover:text-green-500 transition">About</a>
+          <a href="rooms.html" class="text-gray-600 hover:text-green-500 transition">Rooms</a>
+          <a href="contact.html" class="text-green-500 font-medium">Contact</a>
+        </div>
+        <button class="md:hidden focus:outline-none">
+          <i class="fas fa-bars text-gray-600 text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="contact-bg h-96 flex items-center justify-center text-white">
+    <div class="text-center px-4">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 animate-fade-in">Get In Touch</h1>
+      <p class="text-xl md:text-2xl mb-8 animate-fade-in" style="animation-delay: 0.2s;">We'd love to hear from you</p>
+      <a href="#contact-form" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full font-medium transition inline-block animate-fade-in" style="animation-delay: 0.4s;">
+        Contact Us Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-16 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <!-- Contact Form -->
+        <div id="contact-form" class="contact-card p-8 rounded-xl shadow-lg animate-fade-in">
+          <h2 class="text-3xl font-bold text-gray-800 mb-6">Send Us a Message</h2>
+          <form class="space-y-6">
+            <div>
+              <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+              <input type="text" id="name" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500" placeholder="John Doe" required>
+            </div>
+            <div>
+              <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+              <input type="email" id="email" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500" placeholder="john@example.com" required>
+            </div>
+            <div>
+              <label for="subject" class="block text-gray-700 mb-2">Subject</label>
+              <input type="text" id="subject" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500" placeholder="Booking Inquiry" required>
+            </div>
+            <div>
+              <label for="message" class="block text-gray-700 mb-2">Your Message</label>
+              <textarea id="message" rows="5" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500" placeholder="Your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-hover-effect bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-medium w-full transition">
+              Send Message <i class="fas fa-paper-plane ml-2"></i>
+            </button>
+          </form>
+        </div>
+        
+        <!-- Contact Info -->
+        <div class="animate-fade-in" style="animation-delay: 0.2s;">
+          <h2 class="text-3xl font-bold text-gray-800 mb-6">Contact Information</h2>
+          <p class="text-gray-600 mb-8 text-lg">We're here to help and answer any questions you might have. We look forward to hearing from you!</p>
+          
+          <div class="space-y-6">
+            <div class="flex items-start">
+              <div class="bg-green-100 p-3 rounded-full mr-4">
+                <i class="fas fa-map-marker-alt text-green-500 text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-1">Our Location</h3>
+                <p class="text-gray-600">123 Serenity Lane, Accra, Ghana</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="bg-green-100 p-3 rounded-full mr-4">
+                <i class="fas fa-envelope text-green-500 text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-1">Email Us</h3>
+                <p class="text-gray-600">info@serenitystays.com</p>
+                <p class="text-gray-600">bookings@serenitystays.com</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="bg-green-100 p-3 rounded-full mr-4">
+                <i class="fas fa-phone-alt text-green-500 text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-1">Call Us</h3>
+                <p class="text-gray-600">+233 123 456 789</p>
+                <p class="text-gray-600">+233 987 654 321</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mt-10">
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Connect With Us</h3>
+            <div class="flex space-x-4">
+              <a href="#" class="social-icon bg-blue-500 text-white p-3 rounded-full">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon bg-pink-500 text-white p-3 rounded-full">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-icon bg-blue-400 text-white p-3 rounded-full">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon bg-red-500 text-white p-3 rounded-full">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-8 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="rounded-xl overflow-hidden shadow-lg animate-fade-in" style="animation-delay: 0.4s;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.755056418369!2d-0.200385924987258!3d5.60337779439323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9084b2b7a773%3A0x6f10a8e3a0e1f0b5!2sAccra%20Mall!5e0!3m2!1sen!2sgh!4v1691000000000!5m2!1sen!2sgh" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-16 px-4 bg-gray-50">
+    <div class="container mx-auto max-w-4xl">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Frequently Asked Questions</h2>
+      
+      <div class="space-y-4">
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <button class="flex justify-between items-center w-full text-left focus:outline-none">
+            <h3 class="text-xl font-semibold text-gray-800">What are your check-in and check-out times?</h3>
+            <i class="fas fa-chevron-down text-green-500 transition-transform duration-300"></i>
+          </button>
+          <div class="mt-4 text-gray-600 hidden">
+            <p>Our standard check-in time is 3:00 PM and check-out is at 11:00 AM. Early check-in and late check-out may be available upon request, subject to availability.</p>
+          </div>
+        </div>
+        
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <button class="flex justify-between items-center w-full text-left focus:outline-none">
+            <h3 class="text-xl font-semibold text-gray-800">Do you offer airport transfers?</h3>
+            <i class="fas fa-chevron-down text-green-500 transition-transform duration-300"></i>
+          </button>
+          <div class="mt-4 text-gray-600 hidden">
+            <p>Yes, we provide airport transfer services for our guests. Please inform us of your flight details at least 48 hours before your arrival to arrange this service.</p>
+          </div>
+        </div>
+        
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <button class="flex justify-between items-center w-full text-left focus:outline-none">
+            <h3 class="text-xl font-semibold text-gray-800">What is your cancellation policy?</h3>
+            <i class="fas fa-chevron-down text-green-500 transition-transform duration-300"></i>
+          </button>
+          <div class="mt-4 text-gray-600 hidden">
+            <p>We offer free cancellation up to 7 days before your scheduled arrival. Cancellations made within 7 days will be subject to a one-night room charge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center">
+            <i class="fas fa-spa mr-2"></i> Serenity Stays
+          </h3>
+          <p class="text-gray-300">Your peaceful retreat in the heart of the city. Experience luxury, comfort, and exceptional service.</p>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-gray-300 hover:text-green-400 transition">Home</a></li>
+            <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition">About Us</a></li>
+            <li><a href="rooms.html" class="text-gray-300 hover:text-green-400 transition">Rooms & Suites</a></li>
+            <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+          <ul class="space-y-2">
+            <li class="flex items-start">
+              <i class="fas fa-map-marker-alt text-green-400 mr-2 mt-1"></i>
+              <span>123 Serenity Lane, Accra, Ghana</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-phone-alt text-green-400 mr-2 mt-1"></i>
+              <span>+233 123 456 789</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-envelope text-green-400 mr-2 mt-1"></i>
+              <span>info@serenitystays.com</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Newsletter</h4>
+          <p class="text-gray-300 mb-4">Subscribe to our newsletter for special offers and updates.</p>
+          <form class="flex">
+            <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+            <button type="submit" class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-r-lg transition">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+        <p>&copy; 2023 Serenity Stays. All rights reserved.</p>
+        <div class="flex space-x-4 mt-4 md:mt-0">
+          <a href="#" class="text-gray-300 hover:text-green-400 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-gray-300 hover:text-green-400 transition"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-gray-300 hover:text-green-400 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-gray-300 hover:text-green-400 transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
